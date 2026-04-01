@@ -1,0 +1,13 @@
+PyMuPDF==1.24.5
+faiss-cpu==1.8.0
+sentence-transformers==3.0.1
+flask==3.0.3
+beautifulsoup4==4.12.3
+requests==2.32.3
+groq==0.9.0
+httpx==0.27.0
+gTTS==2.5.1
+SpeechRecognition==3.10.4
+scipy==1.13.1
+pydub==0.25.1
+numpy==1.26.4
