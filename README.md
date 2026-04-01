@@ -13,10 +13,10 @@ pinned: false
 A RAG-powered chatbot that helps AIMS students navigate mental health resources.
 
 ## Features
-- 💬 Chat with the preloaded AIMS Student Wellness Handbook
-- 📄 Upload your own PDF or index a URL, then ask questions
-- 🎤 Voice input (microphone) + 🔊 text-to-speech responses
-- 🛡️ Safety filter for crisis and restricted medical queries
+- Chat with the preloaded AIMS Student Wellness Handbook
+- Upload your own PDF or index a URL, then ask questions
+- Voice input (microphone) + 🔊 text-to-speech responses
+- Safety filter for crisis and restricted medical queries
 
 ## Setup
 
