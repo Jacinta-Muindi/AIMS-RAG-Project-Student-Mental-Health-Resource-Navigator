@@ -18,14 +18,6 @@ A RAG-powered chatbot that helps AIMS students navigate mental health resources.
 - Voice input (microphone) + 🔊 text-to-speech responses
 - Safety filter for crisis and restricted medical queries
 
-## Setup
-
-1. Create a Hugging Face Space (Docker SDK, port 7860).
-2. Add your Groq API key(s) as **Repository Secrets**:
-   - `GROQ_KEY_1` — your first Groq API key
-   - `GROQ_KEY_2`, `GROQ_KEY_3`, … (optional extras for key rotation)
-3. Push these files to the Space repo.
-
 ## Stack
 - **LLM:** Groq · Llama 3.3 70B
 - **Embeddings:** sentence-transformers · all-MiniLM-L6-v2
